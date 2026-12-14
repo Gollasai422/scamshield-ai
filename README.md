@@ -1,6 +1,6 @@
-🛡️ ScamShield AI :-
+🛡️ ScamShield AI 
 
-AI-Powered Scam and Phishing Message Detector:-
+AI-Powered Scam and Phishing Message Detector :-
 
 ScamShield AI helps users identify potentially suspicious messages, phishing attempts, and fraudulent job or internship offers using rule-based detection and AI-powered analysis.
 
@@ -18,7 +18,7 @@ ScamShield AI helps users identify potentially suspicious messages, phishing att
 
 Example Messages: Includes sample messages for testing different scenarios.
 
-🧰 Technologies Used:-
+🧰 Technologies Used :-
 
 1.Python
 
@@ -30,7 +30,7 @@ Example Messages: Includes sample messages for testing different scenarios.
 
 5.Regular Expressions (Regex)
 
-⚙️ Installation and Setup:-
+⚙️ Installation and Setup :-
 
 1. Clone the repository
 
@@ -67,7 +67,7 @@ streamlit run app.py
 
 The application will open in your browser.
 
-🧪 Example Use Cases:-
+🧪 Example Use Cases :-
 
 Detecting suspicious internship offers requesting registration fees.
 
@@ -77,7 +77,7 @@ Highlighting urgent messages containing potentially malicious links.
 
 Checking ordinary messages that may not contain suspicious indicators.
 
-🔍 How It Works:-
+🔍 How It Works :-
 
 1.The user enters a message.
 
@@ -89,17 +89,17 @@ Checking ordinary messages that may not contain suspicious indicators.
 
 5.The application displays the findings to help the user make a more informed decision.
 
-🌐 Deployment:-
+🌐 Deployment :-
 
 This application can be deployed using Streamlit Community Cloud.
 
 Configure GROQ_API_KEY in the app's Streamlit Secrets settings before using the deployed application.
 
-⚠️ Disclaimer:-
+⚠️ Disclaimer :-
 
 ScamShield AI is an educational and awareness tool. Its results are indicative, not a guarantee that a message is safe or fraudulent. Always independently verify suspicious requests through official channels. Never share passwords, OTPs, PINs, or banking credentials with untrusted contacts.
 
-👨‍💻 Author:-
+👨‍💻 Author :-
 
 Developed as an AI project for learning and cybersecurity awareness.
 
