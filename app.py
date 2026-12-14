@@ -9,6 +9,18 @@ from groq import APIConnectionError, APIStatusError, RateLimitError
 
 load_dotenv()
 
+def get_groq_api_key():
+    api_key = os.getenv("GROQ_API_KEY")
+
+    if api_key:
+        return api_key
+
+    try:
+        return st.secrets["GROQ_API_KEY"]
+    except Exception:
+        return None
+
+
 st.set_page_config(
     page_title="ScamShield AI",
     page_icon="🛡️",
@@ -104,7 +116,7 @@ def rule_based_analysis(message):
 
 
 def groq_analysis(message, rule_score, findings):
-    api_key = os.getenv("GROQ_API_KEY")
+    api_key = get_groq_api_key()
 
     if not api_key:
         raise ValueError(
