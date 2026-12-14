@@ -1,10 +1,10 @@
-🛡️ ScamShield AI:-
+🛡️ ScamShield AI :-
 
 AI-Powered Scam and Phishing Message Detector:-
 
 ScamShield AI helps users identify potentially suspicious messages, phishing attempts, and fraudulent job or internship offers using rule-based detection and AI-powered analysis.
 
-🚀 Features:-
+🚀 Features :-
 
 1.Rule-Based Detection: Checks messages for suspicious patterns and common scam indicators.
 
